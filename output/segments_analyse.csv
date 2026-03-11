@@ -1,0 +1,6 @@
+Segment,Nb_Clients,Recency_Moy,Frequency_Moy,Monetary_Moy,R_Score_Moy,F_Score_Moy,M_Score_Moy,RFM_Moy
+Champions,15394,92.1,1.0,139.9,4.5,4.5,3.04,4.01
+Potentiel,15586,92.91,1.0,139.91,4.49,2.5,3.03,3.34
+Autres,26942,185.22,1.0,132.04,3.43,2.42,2.99,2.95
+A risque,23242,397.29,1.0,138.63,1.5,4.0,2.98,2.83
+Perdus,15305,396.91,1.0,137.61,1.5,1.5,2.97,1.99
